@@ -21,5 +21,8 @@ int main(){
 
     noobet(22,'L');
 
+
+    proK(623);
+
     return 0;
 }
