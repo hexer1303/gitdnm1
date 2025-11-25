@@ -9,7 +9,7 @@ int meatet(int n){
 }
 
 int main(){
-    printf("par\n");
+    printf("pardal\n");
 
     int a = 34, b;
 
