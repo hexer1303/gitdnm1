@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include "etlilik.h"
 
 int meatet(int n){
     if(n > 1){
@@ -17,6 +18,8 @@ int main(){
     printf("%d\t%c", a+b, c-'a'+'A');
     printf("%d\n", a+b);
     printf("%d",meatet(8));
+
+    noobet(22,'L');
 
     return 0;
 }
