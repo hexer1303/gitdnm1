@@ -14,7 +14,6 @@ int main(){
     int a = 34, b;
 
     printf("%d\n", a+b);
-
     printf("%d",meatet(8));
 
     return 0;
